@@ -1,0 +1,5 @@
+path	size	git_status	notes
+Data_QCD/qcd_generation	128G	ignored	QCD generated HT-bin samples and R03 Delphes outputs, ignored by git
+Data_QCD/qcd_preselection	1.2G	ignored	processed QCD preselection datasets, ignored by git
+Data_QCD/qcd_cms_preselection	3.4M	ignored	processed QCD CMS-style preselection datasets, ignored by git
+Data_QCD/opendata_qcd	81G	ignored	CMS/OpenData QCD files, ignored by git

@@ -1,0 +1,34 @@
+# Generated caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+*~
+*.swp
+*.tmp
+*.bak
+
+# Logs and runtime output
+*.log
+*.out
+*.err
+tmp*/
+**/tmp*/
+
+# Large data/model artifacts
+*.root
+*.hepmc
+*.hepmc.gz
+*.lhe
+*.lhe.gz
+*.npz
+*.npy
+*.pkl
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt

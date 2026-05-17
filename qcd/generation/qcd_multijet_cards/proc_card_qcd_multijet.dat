@@ -1,0 +1,6 @@
+import model sm
+define p = g u d s c b u~ d~ s~ c~ b~
+define j = g u d s c b u~ d~ s~ c~ b~
+generate p p > j j
+add process p p > j j j
+add process p p > j j j j

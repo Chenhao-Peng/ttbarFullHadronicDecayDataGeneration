@@ -1,0 +1,6 @@
+path	size	git_status	notes
+Data_ttbar/ttbar_generation_1	1.9T	ignored	original ttbar_prod_i generation outputs; large MadGraph/Delphes data, ignored by git
+Data_ttbar/ttbar_generation_2	1.9T	ignored	ttbar_prod_R03_i generation outputs; large MadGraph/Delphes data, ignored by git
+Data_ttbar/R03Series_ReDelphes	1.8T	ignored	re-Delphes/reclustered R=0.3 ROOT series and temporary outputs, ignored by git
+Data_ttbar/ttbar_preselection	68G	ignored	processed ttbar preselection datasets, ignored by git
+Data_ttbar/ttbar_cms_preselection	1.5G	ignored	processed ttbar CMS-style preselection datasets, ignored by git
